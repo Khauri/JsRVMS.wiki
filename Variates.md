@@ -1,0 +1,8 @@
+| Variate                                                                | Arguments                                  |     Range     | Mean      | Variance               | Type     |
+|------------------------------------------------------------------------|--------------------------------------------|:-------------:|-----------|------------------------|----------|
+| [Bernoulli](https://en.wikipedia.org/wiki/Bernoulli_distribution)      | p - probability                            |     [0,1]     | p         | p*(1-p)                | Discrete |
+| [Binomial](https://en.wikipedia.org/wiki/Binomial_distribution)        | n - number of trials <br/> p - probability |     [0,n]     | n*p       | n*p*(1-p)              | Discrete |
+| [Equilikely](https://en.wikipedia.org/wiki/Equiprobability)            | a - lower bound <br/> b - upper bound      |     [a,b]     | (a+b)/2   | ((b-a+1)*(b-a+1)-1)/12 | Discrete |
+| [Geometric](https://en.wikipedia.org/wiki/Geometric_distribution)      | p - probability                            | [0, Infinity] | p/(1-p)   | p/((1-p)*(1-p))        | Discrete |
+| [Pascal](https://en.wikipedia.org/wiki/Negative_binomial_distribution) | n - number of trial <br/> p - probability  | [0, Infinity[ | n*p/(1-p) | n*p/((1-p)*(1-p))      | Discrete |
+| [Poisson](https://en.wikipedia.org/wiki/Poisson_distribution)          | m - rate                                   | [0, Infinity] | m         | m                      | Discrete |
