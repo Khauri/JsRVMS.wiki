@@ -1,8 +1,14 @@
-| Variate                                                                | Arguments                                  |     Range     | Mean      | Variance               | Type     |
-|------------------------------------------------------------------------|--------------------------------------------|:-------------:|-----------|------------------------|----------|
-| [Bernoulli](https://en.wikipedia.org/wiki/Bernoulli_distribution)      | p - probability                            |     [0,1]     | p         | p*(1-p)                | Discrete |
-| [Binomial](https://en.wikipedia.org/wiki/Binomial_distribution)        | n - number of trials <br/> p - probability |     [0,n]     | n*p       | n*p*(1-p)              | Discrete |
-| [Equilikely](https://en.wikipedia.org/wiki/Equiprobability)            | a - lower bound <br/> b - upper bound      |     [a,b]     | (a+b)/2   | ((b-a+1)*(b-a+1)-1)/12 | Discrete |
-| [Geometric](https://en.wikipedia.org/wiki/Geometric_distribution)      | p - probability                            | [0, Infinity] | p/(1-p)   | p/((1-p)*(1-p))        | Discrete |
-| [Pascal](https://en.wikipedia.org/wiki/Negative_binomial_distribution) | n - number of trial <br/> p - probability  | [0, Infinity[ | n*p/(1-p) | n*p/((1-p)*(1-p))      | Discrete |
-| [Poisson](https://en.wikipedia.org/wiki/Poisson_distribution)          | m - rate                                   | [0, Infinity] | m         | m                      | Discrete |
+| Variate                                                                    | Arguments                                  |         Range         | Mean          | Variance                   | Type       |
+|----------------------------------------------------------------------------|--------------------------------------------|:---------------------:|---------------|----------------------------|------------|
+| [Bernoulli](https://en.wikipedia.org/wiki/Bernoulli_distribution)          | p - probability                            |         [0,1]         | p             | p*(1-p)                    | Discrete   |
+| [Binomial](https://en.wikipedia.org/wiki/Binomial_distribution)            | n - number of trials <br/> p - probability |         [0,n]         | n*p           | n*p*(1-p)                  | Discrete   |
+| [Chisquare](https://en.wikipedia.org/wiki/Chi-squared_distribution)        | n                                          | (0, Infinity)         | n             | 2*n                        | Continuous |
+| [Erlang](https://en.wikipedia.org/wiki/Erlang_distribution)                | n, b                                       | (0, Infinity)         | n*b           | n*b*b                      | Continuous |
+| [Equilikely](https://en.wikipedia.org/wiki/Equiprobability)                | a - lower bound <br/> b - upper bound      |         [a,b]         | (a+b)/2       | ((b-a+1)*(b-a+1)-1)/12     | Discrete   |
+| [Exponential](https://en.wikipedia.org/wiki/Exponential_distribution)      | m                                          | (0, Infinity)         | m             | m*m                        | Continuous |
+| [Geometric](https://en.wikipedia.org/wiki/Geometric_distribution)          | p - probability                            |     [0, Infinity]     | p/(1-p)       | p/((1-p)*(1-p))            | Discrete   |
+| [LogNormal](https://en.wikipedia.org/wiki/Log-normal_distribution)         | a, b                                       | (0, Infinity)         | e^(a + b*b/2) | e^(b*b) - 1)*e^(2*a + b*b) | Continuous |
+| [Normal](https://en.wikipedia.org/wiki/Normal_distribution)                | m, s                                       | (-Infinity, Infinity) | m             | s*s                        | Continuous |
+| [Pascal](https://en.wikipedia.org/wiki/Negative_binomial_distribution)     | n - number of trial <br/> p - probability  |     [0, Infinity[     | n*p/(1-p)     | n*p/((1-p)*(1-p))          | Discrete   |
+| [Poisson](https://en.wikipedia.org/wiki/Poisson_distribution)              | m - rate                                   |     [0, Infinity]     | m             | m                          | Discrete   |
+| [Uniform](https://en.wikipedia.org/wiki/Uniform_distribution_(continuous)) | a - lower bound <br/> b - upper bound      | [a, b]                | (a+b)/2       | (b-a)*(b-a)/12             | Continuous |
